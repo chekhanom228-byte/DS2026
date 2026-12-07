@@ -1,0 +1,11 @@
+build/
+results/
+.vscode/
+reports/
+**/data/
+*.exe
+*.o
+*.obj
+*.pdb
+*.dll
+*.pdf.tmp
